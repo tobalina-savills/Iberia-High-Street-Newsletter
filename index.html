@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>High Street · Savills</title>
+<meta name="description" content="Operaciones de Retail High Street firmadas por Savills en España, ciudad a ciudad.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500&family=Playfair+Display:ital,wght@0,400;1,400&family=Inter:wght@400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<a class="sr" href="#ciudades">Saltar al índice de ciudades</a>
+<header class="bar">
+  <a class="brand" href="#top" aria-label="Savills High Street, inicio"><img src="img/savills-logo.png" alt="Savills" width="40" height="40"><span>High Street</span></a>
+  <button class="ix" type="button" data-ov aria-haspopup="dialog">Ciudades <sup data-tot="cities"></sup></button>
+</header>
+
+<main id="top">
+<section class="hero" aria-labelledby="h1">
+  <div class="hc">
+    <p class="kick">Retail High Street · Diciembre 2026</p>
+    <h1 id="h1"><span><b>El prime</b></span><span><b>se expande.</b></span></h1>
+    <nav class="go" aria-label="Elegir país">
+      <a href="#espana">España ↓</a>
+      <a href="#portugal" class="soon">Portugal <small>Próximamente</small></a>
+    </nav>
+  </div>
+  <div class="strip" id="strip" aria-label="Locales firmados"></div>
+</section>
+
+<section class="sec voice" aria-label="Cita de David Barragán">
+  <figure class="q rv">
+    <img class="q-img" src="img/david-retrato.webp" alt="David Barragán" width="230" height="244" loading="lazy" decoding="async">
+    <div>
+      <blockquote><p style="margin:0">Cita de David Barragán sobre la expansión del eje prime hacia zonas secundarias.</p></blockquote>
+      <figcaption class="who"><b>David Barragán</b><span>Executive Director, Head of Retail High Street</span></figcaption>
+    </div>
+  </figure>
+</section>
+
+<section class="kpi" aria-labelledby="kpi-l">
+  <div class="kpi-in">
+    <p class="kpi-l" id="kpi-l">Datos clave</p>
+    <div class="kpi-b">
+      <ul class="kpis">
+        <li class="kp"><b>0</b><span><strong>Rentas</strong>Renta mensual · €/m²<em>Pendiente de confirmar</em></span></li>
+        <li class="kp"><b>0</b><span><strong>Disponibilidad</strong>Locales disponibles · %<em>Pendiente de confirmar</em></span></li>
+        <li class="kp"><b>0</b><span><strong>Demanda</strong>Superficie contratada · m²<em>Pendiente de confirmar</em></span></li>
+      </ul>
+      <p class="kpi-n">Valores de muestra (0), no datos reales. Cifras, periodo y fuente pendientes de confirmar.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="ciudades" aria-labelledby="h2">
+  <div class="ix-head">
+    <h2 id="h2">Ciudad a <i class="it">ciudad</i></h2>
+    <div class="tabs" role="tablist" aria-label="País">
+      <button class="tab" role="tab" data-k="es" aria-selected="true">España <sup data-tot="ops"></sup></button>
+      <button class="tab" role="tab" data-k="pt" aria-selected="false">Portugal <sup>Próx.</sup></button>
+    </div>
+  </div>
+  <div class="grid">
+    <aside class="side" aria-label="Mapa"><div><svg id="map" role="group" aria-label="Mapa de ciudades. Círculos proporcionales al número de operaciones"></svg><p>Círculo proporcional al número de operaciones.</p></div></aside>
+    <div><ol id="index" aria-label="Ciudades"></ol>
+      <p class="note">Fuente: Savills Retail High Street. <span data-tot="ops"></span> operaciones publicadas; no incluye operaciones confidenciales.</p></div>
+  </div>
+</section>
+
+<section class="sec end" aria-labelledby="h-end">
+  <h2 id="h-end">¿Cuál es la siguiente calle de <i class="it">tu marca</i>?</h2>
+  <div class="go"><a href="https://www.savills.es">Hablemos →</a><span class="mail">email del equipo High Street</span></div>
+</section>
+</main>
+<footer><span>© 2026 Savills</span><a href="https://www.savills.es">savills.es</a></footer>
+
+<div id="peek" aria-hidden="true"><img alt=""></div>
+<div class="ov" id="ov" role="dialog" aria-modal="true" aria-label="Índice de ciudades" hidden>
+  <div class="ov-t"><span>Índice</span><button id="ovX" type="button">Cerrar</button></div>
+  <ul id="ovList"></ul>
+</div>
+<script src="js/vendor/d3-geo.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
